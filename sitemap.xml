@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <url>
+       <loc>https://hokkuhoku.github.io/wcb-cafe/index.html</loc>
+       <lastmod>2026-11-27T07:14:00+00:00</lastmod>
+       <priority>1.0000</priority>
+  </url>
+  <url>
+       <loc>https://hokkuhoku.github.io/wcb-cafe/news.html</loc>
+       <lastmod>2026-11-27T07:14:00+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://hokkuhoku.github.io/wcb-cafe/menu.html</loc>
+       <lastmod>2026-11-27T07:14:00+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+  <url>
+       <loc>https://hokkuhoku.github.io/wcb-cafe/contact.html</loc>
+       <lastmod>2026-11-27T07:14:00+00:00</lastmod>
+       <priority>0.8000</priority>
+  </url>
+</urlset>
